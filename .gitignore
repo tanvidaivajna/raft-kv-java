@@ -1,0 +1,7 @@
+# Compiled classes
+bin/
+*.class
+
+# Eclipse
+.settings/
+.metadata/
